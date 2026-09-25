@@ -10,19 +10,19 @@
 - [Freesound](https://freesound.org/)
 - [Epidemic Sound](https://www.epidemicsound.com/music/featured/?override_referrer=)
 
-#### Sounds
+## Sounds
 - [Freesound Swoosh](https://freesound.org/search/?q=swoosh&f=tag%253A%2522sfx%2522&s=Date+added+%28newest+first%29&si_tags=0&si_name=0&si_description=0&si_packname=0&si_sound_id=0&si_username=0&d0=0&d1=%2A&ig=0&r=0&g=1&dp=0&cm=0&mm=0&page=2#sound)
 - [Freesound - Woosh by Sadiquecat](https://freesound.org/people/Sadiquecat/packs/39524/?downloaders=1)
 - [Audio library - YouTube Studio](https://studio.youtube.com/channel/UCbQvL4pPDpp07Jx0zB8dT8w/music)
 - [Pixabay Sound Effects](https://pixabay.com/sound-effects/)
 
-#### Tools
+## Tools
 - [Filmot - Search in Youtube captions and subtitles](https://filmot.com/)
 - [WhatTheFont Font Finder - Identify Fonts by Image](https://www.myfonts.com/pages/whatthefont/result)
 - [Aegisub - Subtitle Editor](https://aegisub.org/)
 - [Blender Shortcuts - Make similar for Cubase, Dorico](https://hollisbrown.github.io/blendershortcuts/)
 
-#### Music
+## Music
 - [Composers Site Competitions](https://live-composers.pantheonsite.io/)
 - [Musical Chairs Competitions](https://www.musicalchairs.info/composer/competitions)
 
@@ -62,7 +62,7 @@
 - [Compelling Animated Illustration (Domestika)](https://www.domestika.org/en/courses/4661-creating-a-compelling-animated-illustration-in-adobe-fresco)
 - [Premiere Pro & After Effects Training](https://adobevideotraining.com/)
 
-#### ffmpeg
+## ffmpeg
 - [FFmpeg - Ultimate Guide](https://img.ly/blog/ultimate-guide-to-ffmpeg/)
 - [Yt-dlp Commands: The Complete Tutorial For Beginners (2026) - OSTechNix](https://ostechnix.com/yt-dlp-tutorial/)
 - [Documentation](https://ffmpeg.org/documentation.html?utm_source=chatgpt.com)
