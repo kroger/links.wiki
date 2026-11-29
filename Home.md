@@ -1,3 +1,8 @@
+## Windows Apps
+
+- https://www.majorgeeks.com/
+- https://www.softpedia.com/
+
 ## YouTube Tools
 
 - [YouTube Channel Stats Checker - TunePocket Tools](https://www.tunepocket.com/youtube-channel-stats-checker/)
